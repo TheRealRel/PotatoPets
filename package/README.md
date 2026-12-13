@@ -1,5 +1,7 @@
 Stone statues of two good dogs for your hall: Pancho the Brave and Pepper the Vigilant, life size and carved from the game's own stone, each in the colours of the real dog.
 
+![Pancho the Brave](https://raw.githubusercontent.com/TheRealRel/PotatoPets/main/docs/images/pancho.png) ![Pepper the Vigilant](https://raw.githubusercontent.com/TheRealRel/PotatoPets/main/docs/images/pepper.png)
+
 **Pancho the Brave** sits tall and fearless in brown stone, with the white blaze down his face and the white on his chest.
 
 **Pepper the Vigilant** keeps watch over the hall in pale stone, with her tan ears and the tan spot on top of her head.
