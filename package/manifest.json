@@ -1,0 +1,10 @@
+{
+    "name": "PotatoPets",
+    "version_number": "1.0.0",
+    "website_url": "https://github.com/TheRealRel/PotatoPets",
+    "description": "Life-size stone statues of two good dogs, Pancho the Brave and Pepper the Vigilant, for your hall. Built with the hammer at the stonecutter.",
+    "dependencies": [
+        "denikson-BepInExPack_Valheim-5.4.2351",
+        "ValheimModding-Jotunn-2.30.2"
+    ]
+}
